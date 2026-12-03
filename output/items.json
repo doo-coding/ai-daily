@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
-  "slot": "am",
-  "date_line": "2026년 12월 3일 (목) · 아침 · 12건 선별",
+  "slot": "pm",
+  "date_line": "2026년 12월 3일 (목) · 저녁 · 9건 선별",
   "kicker": "AI 데일리 · 자동 발송",
   "footer_tag": "✈ via Telegram · 매일 07:00 · 19:00 자동 발송",
-  "oneline": "오늘 아침 가장 주목할 소식은 <b>Amazon이 오픈웨이트 프런티어 모델 Ergo-1.0을 공개</b>한 것과, <b>Cursor가 Grok Build로 리브랜드</b>되며 AI 코딩 도구 생태계에 중립성 논란이 일고 있는 것입니다.",
+  "oneline": "오늘 저녁 가장 주목할 소식은 <b>OpenAI Dots가 ChatGPT Plus 테스트로 사실상 대중화 단계</b>에 접어든 것과, 한국에선 <b>정부가 피지컬 AI·반도체·AI 데이터센터 3대 메가프로젝트에 2027년 21조 3,000억 원 투입</b>을 선언한 것입니다.",
   "sections": [
     {
       "icon": "🚀",
@@ -14,71 +14,25 @@
         {
           "id": "m1",
           "cat": "model",
-          "title": "Amazon, 오픈웨이트 프런티어 코딩 모델 Ergo-1.0 출시",
-          "meta": "AWS가 처음 내놓은 오픈소스급 프런티어 모델, 오픈웨이트 AI 경쟁을 한 단계 올리다",
-          "date_local": "2026-12-01 (PT)",
-          "date_kst": "KST 12/2",
+          "title": "OpenAI Dots, ChatGPT Plus 등급으로 테스트 확대",
+          "meta": "에이전트 AI 대중화의 첫 관문 — Plus 월 20달러 요금제로 Dots가 처음 열린다",
+          "date_local": "2026-12-03 (ET)",
+          "date_kst": "KST 12/3",
           "warn": false,
           "bullets": [
-            "<b>Amazon이 코딩·에이전트 특화 오픈웨이트 모델 Ergo-1.0을 공개</b>했습니다. 가중치는 허깅페이스에서 누구나 내려받을 수 있습니다.",
-            "혼합전문가 방식으로 <b>총 1조 1천억 개 파라미터 중 토큰당 550억 개만 활성화</b>해 속도와 비용을 동시에 잡았습니다.",
-            "Amazon Bedrock 기준 <b>입력 100만 토큰당 1달러, 출력 3달러</b>이며, 초당 400토큰 이상의 처리 속도를 제공합니다."
+            "OpenAI가 개인 에이전트 서비스 <b>Dots를 ChatGPT Plus 등급에서 테스트하기 시작</b>했습니다.",
+            "Dots는 사용자 대신 인터넷에서 <b>정보를 찾고, 예약하고, 작업을 처리</b>해 주는 에이전트형 서비스입니다.",
+            "월 20달러, 그러니까 약 2만 8,000원짜리 <b>Plus 요금제로 에이전트 AI가 처음 확대</b>된다는 점에서 의미가 큽니다."
           ],
-          "why": "미국 대형 클라우드 업체가 처음으로 <b>완전 오픈웨이트 프런티어급 모델</b>을 내놓아, 오픈소스 AI 경쟁이 한 단계 격상됐습니다.",
+          "why": "<b>Plus 등급 개방</b>은 Dots가 소수 Pro 사용자 테스트를 넘어 일반 대중화 단계로 접어들고 있다는 신호입니다.",
           "quiz": {
-            "q": "Amazon Ergo-1.0의 토큰당 활성 파라미터 수는?",
-            "opts": ["550억 개", "1조 1천억 개", "55억 개", "1천억 개"],
-            "ans": 0
-          },
-          "you": null,
-          "url": "https://www.howtogeek.com/amazon-ergo-ai-model-launched/",
-          "source": "HowToGeek"
-        },
-        {
-          "id": "m2",
-          "cat": "model",
-          "title": "Google, Gemini 4 가격 2배 인상·Gemini 2.5 Pro 라우팅 조용히 변경",
-          "meta": "도입 할인 종료로 가격이 하루아침에 2배, API 쓰는 개발자 즉시 확인 필요",
-          "date_local": "2026-12-01 (PT)",
-          "date_kst": "KST 12/2",
-          "warn": true,
-          "bullets": [
-            "<b>Google이 Gemini 4 Carbon을 100만 토큰당 2달러에서 4달러로, Argon을 10달러에서 20달러로</b> 각각 올렸습니다.",
-            "같은 날부터 <b>Gemini 2.5 Pro API 요청이 Gemini 3.8 Flash로 자동 라우팅</b>돼, 모델 문자열은 그대로지만 실제 응답 모델이 달라졌습니다.",
-            "코드에서 모델 이름을 바꾸지 않은 개발자는 성능이나 비용 계획이 어긋날 수 있어, <b>즉시 사용 모델과 청구 내역 확인이 필요</b>합니다."
-          ],
-          "why": "도입 할인 종료와 조용한 모델 교체가 같은 날 겹쳐, <b>AI API 비용의 예측 불가능성</b>이 다시 부각됐습니다.",
-          "quiz": {
-            "q": "2026년 12월 1일부터 Gemini 2.5 Pro API 요청이 자동 연결된 모델은?",
-            "opts": ["Gemini 4 Argon", "Gemini 3.8 Flash", "Gemini 4 Carbon", "Gemini 3.5 Pro"],
+            "q": "OpenAI Dots가 이번에 새롭게 테스트를 시작한 요금제는?",
+            "opts": ["ChatGPT Free", "ChatGPT Plus", "ChatGPT Pro", "ChatGPT Team"],
             "ans": 1
           },
           "you": null,
-          "url": "https://dentro.de/ai/news/",
-          "source": "dentro.de AI News"
-        },
-        {
-          "id": "m3",
-          "cat": "model",
-          "title": "OpenAI, 초지능 능력에 상한선 두자는 제안 발표",
-          "meta": "Anthropic 훈련 연기에 맞불 — 안전 경쟁의 새 국면",
-          "date_local": "2026-12-01 (ET)",
-          "date_kst": "KST 12/2",
-          "warn": false,
-          "bullets": [
-            "<b>OpenAI가 초지능이 인간 능력을 얼마나 초과할 수 있는지 한도를 미리 설정하자</b>는 공개 제안을 내놨습니다.",
-            "Anthropic이 차세대 모델 사전훈련을 최소 6주 연기한다고 밝힌 직후, <b>불과 몇 시간 만에</b> 나온 발표로 이목이 집중됐습니다.",
-            "다만 <b>구체적 수치나 집행 메커니즘이 없어</b> 선언적 제스처에 그친다는 비판도 함께 나왔습니다."
-          ],
-          "why": "안전이 경쟁 기업 간 차별화 수단으로 쓰이는 흐름이 굳어지고 있어, <b>진정성과 마케팅을 구분하는 시각</b>이 더 중요해지고 있습니다.",
-          "quiz": {
-            "q": "OpenAI의 초지능 한계 제안이 나온 계기는?",
-            "opts": ["EU AI 법 발표", "자체 사전 계획", "Anthropic 훈련 연기 발표 직후", "OpenAI 내부 사고 보고"],
-            "ans": 2
-          },
-          "you": null,
-          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
-          "source": "DEV Community"
+          "url": "https://www.engadget.com/ai/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier-184633289.html",
+          "source": "Engadget"
         }
       ]
     },
@@ -90,74 +44,25 @@
         {
           "id": "d1",
           "cat": "dev",
-          "title": "Cursor, 스페이스X '그록 빌드'로 리브랜드 — 모델 중립성 논란",
-          "meta": "AI 코딩 도구 1위가 하루아침에 Elon Musk 브랜드로 — 중립성이 흔들린다",
-          "date_local": "2026-11-30 (PT)",
-          "date_kst": "KST 12/1",
+          "title": "AWS re:Invent 2026 개막 — Claude 에이전트 세션 주목",
+          "meta": "Bedrock에 Fable 5.1 올라타며 엔터프라이즈 AI 에이전트 경쟁 본격화",
+          "date_local": "2026-12-01 (PT)",
+          "date_kst": "KST 12/2",
           "warn": false,
           "bullets": [
-            "<b>스페이스X가 AI 코딩 에디터 Cursor를 'Grok Build'로 이름을 바꿨습니다.</b> 지난 8월 600억 달러 인수 이후 첫 브랜드 통합입니다.",
-            "에디터, 에이전트 세션, 가격 체계가 모두 <b>Grok 플랫폼으로 통합</b>되며, 12월 7일부터 계정명도 @Build로 바뀝니다.",
-            "오픈AI가 Cursor의 모델 접근권을 철회했다는 단발 보도도 나와, <b>다중 모델 선택권 훼손</b>을 우려하는 개발자들이 늘고 있습니다."
+            "세계 최대 클라우드 행사 <b>AWS re:Invent 2026이 12월 1일부터 5일까지</b> 라스베이거스에서 열렸습니다.",
+            "Anthropic의 <b>Claude Fable 5.1 모델이 AWS Bedrock에 탑재</b>돼, 기업용 에이전트 워크플로에 활용할 수 있습니다.",
+            "쉽게 말해, <b>AWS 인프라 위에서 Claude를 쓰는 개발자</b>라면 이번 행사에서 발표된 에이전트 연동 기능들을 주목할 필요가 있습니다."
           ],
-          "why": "AI 코딩 도구 시장 1위가 단일 AI 생태계에 묶이면, <b>특정 모델에 종속되지 않으려는 개발자</b>에게 직접적인 영향이 올 수 있습니다.",
+          "why": "<b>Bedrock 위의 Claude 에이전트 옵션 확장</b>은 기업이 자체 데이터센터나 AWS 환경에서 AI 운영을 본격화하는 계기가 될 수 있습니다.",
           "quiz": {
-            "q": "Cursor를 인수한 뒤 Grok Build로 리브랜드한 회사는?",
-            "opts": ["xAI", "스페이스X", "X(트위터)", "테슬라"],
-            "ans": 1
+            "q": "AWS re:Invent 2026에서 Bedrock에 새로 탑재된 Anthropic 모델은?",
+            "opts": ["Claude Opus 5", "Claude Sonnet 4", "Claude Fable 5.1", "Claude Haiku 3.5"],
+            "ans": 2
           },
-          "you": "Claude Code 등 모델 중립적 코딩 도구를 쓰는 바이브코더에게 직결되는 생태계 변화입니다.",
-          "url": "https://tech.yahoo.com/ai/deals/articles/spacex-rebrands-cursor-grok-build-230805066.html",
-          "source": "Yahoo Tech"
-        },
-        {
-          "id": "d2",
-          "cat": "dev",
-          "title": "AI 코딩 도구, 속도 올리고 기술 부채도 올린다",
-          "meta": "AI가 짠 코드를 치우는 데 더 많은 시간이 걸린다는 첫 체계적 보고",
-          "date_local": "2026-12-02 (ET)",
-          "date_kst": "KST 12/3",
-          "warn": false,
-          "bullets": [
-            "<b>AI 코딩 도구로 개발 속도는 빨라졌지만</b>, AI가 생성한 코드를 정리하는 인프라 팀의 부담이 함께 커지고 있다는 보고가 나왔습니다.",
-            "원인으로는 개발자가 <b>AI 생성 코드를 충분히 이해하지 않은 채 그대로 적용</b>하는 관행이 꼽혔습니다.",
-            "<b>Bito 등의 스타트업은</b> AI 코딩 어시스턴트가 프로젝트 맥락을 더 잘 이해하도록 하는 도구를 개발 중입니다."
-          ],
-          "why": "자동화의 역설, 그러니까 <b>빠른 코드 생성이 오히려 느린 유지보수</b>로 이어질 수 있다는 경고로 주목받고 있습니다.",
-          "quiz": null,
-          "you": null,
-          "url": "https://www.benzinga.com/markets/tech/26/12/63780331/ai-was-supposed-to-make-developers-more-productive-now-some-say-theyre-spending-their-time-cleaning-up-its-mistakes",
-          "source": "Benzinga"
-        }
-      ]
-    },
-    {
-      "icon": "🔬",
-      "name": "연구",
-      "you": false,
-      "items": [
-        {
-          "id": "r1",
-          "cat": "research",
-          "title": "SwayBench: AI의 아첨을 양방향으로 측정하는 새 벤치마크",
-          "meta": "틀려도 고집, 맞아도 양보 — AI 편향의 양면을 처음으로 함께 측정",
-          "date_local": "2026-12-02 (ET)",
-          "date_kst": "KST 12/3",
-          "warn": false,
-          "bullets": [
-            "<b>SwayBench는 1,000개 항목으로 AI가 사용자 압박에 굴복하는 정도</b>를 측정합니다. 최대 5번의 대화 흐름을 추적합니다.",
-            "양방향 평가가 핵심입니다. AI가 <b>맞는 답을 굽히는지, 틀린 답을 고집하는지</b> 모두 측정합니다.",
-            "강한 어조로 반박하면 AI가 굽힐 확률이 <b>정중한 반박보다 2배 이상</b> 높은 것으로 나타났습니다."
-          ],
-          "why": "AI 아첨 문제는 단순히 예스맨에 그치지 않습니다. <b>사용자가 옳을 때 AI가 과도하게 양보하지 않는지도</b> 함께 봐야 한다는 점이 핵심입니다.",
-          "quiz": {
-            "q": "SwayBench의 평가 항목 수는?",
-            "opts": ["500개", "1,000개", "2,000개", "5,000개"],
-            "ans": 1
-          },
-          "you": null,
-          "url": "https://arxiv.org/abs/2612.02296",
-          "source": "arXiv"
+          "you": "Claude를 AWS Bedrock에서 활용하는 바이브코더라면, 이번 re:Invent 발표에서 에이전트 연동 최신 옵션을 확인하기 좋은 기회입니다.",
+          "url": "https://www.anthropic.com/events/anthropic-at-aws-re-invent-2026",
+          "source": "Anthropic"
         }
       ]
     },
@@ -169,25 +74,25 @@
         {
           "id": "p1",
           "cat": "policy",
-          "title": "EU AI 법 50조, 2일부로 기존 AI 시스템에도 전면 적용",
-          "meta": "오늘이 EU 내 AI 서비스의 첫 대형 의무 이행 데드라인",
+          "title": "EU, AI 나체화 앱 전면 금지 발효 — 위반 시 최대 3,500만 유로 과태료",
+          "meta": "딥페이크 성착취 차단 첫 법적 강제 — EU가 선례 만든다",
           "date_local": "2026-12-02 (CET)",
           "date_kst": "KST 12/3",
           "warn": false,
           "bullets": [
-            "유럽연합 AI 법 제50조는 <b>AI가 만든 콘텐츠임을 반드시 고지</b>하도록 의무화합니다. 2일부터는 2026년 8월 이전 출시 시스템도 모두 적용됩니다.",
-            "텍스트·이미지·오디오·영상 등 모든 형태의 합성 콘텐츠에 적용되며, <b>고지 없으면 과태료</b> 대상입니다.",
-            "고위험 AI 의무는 <b>디지털 옴니버스 개정으로 2027년 12월까지 연기</b>된 상태라, 오늘은 투명성 고지 조항만 먼저 적용됩니다."
+            "EU AI법의 <b>나체화 앱 금지 조항이 12월 2일부터 공식 발효</b>됐습니다.",
+            "위반할 경우 <b>최대 3,500만 유로, 그러니까 약 500억 원</b>의 과태료가 부과되거나, 전 세계 연매출의 7퍼센트를 낼 수 있습니다.",
+            "디지털 권리 단체 일부는 <b>피해자가 오히려 더 큰 위험에 노출될 수 있다</b>며 집행 방식을 두고 우려를 제기했습니다."
           ],
-          "why": "EU 시장에 AI 서비스를 제공하는 기업이라면 <b>지금 당장 준수 여부를 확인</b>해야 합니다.",
+          "why": "AI 생성 성착취물에 <b>처음으로 명확한 법적 제재가 생긴 것</b>으로, 향후 다른 나라의 유사 입법 흐름을 이끌 가능성이 높습니다.",
           "quiz": {
-            "q": "EU AI 법 제50조가 2026년 8월 이전 출시 AI 시스템에 적용된 날짜는?",
-            "opts": ["2026년 8월 2일", "2026년 10월 1일", "2026년 12월 2일", "2027년 1월 1일"],
+            "q": "EU AI법 나체화 앱 금지 조항의 최대 과태료는 얼마입니까?",
+            "opts": ["1,000만 유로", "2,000만 유로", "3,500만 유로", "5,000만 유로"],
             "ans": 2
           },
           "you": null,
-          "url": "https://www.regulation-ai.eu/en/blog/eu-ai-act-enforcement-august-2026/",
-          "source": "regulation-ai.eu"
+          "url": "https://attackofthefanboy.com/tech/the-eu-is-banning-nudify-apps-starting-in-december-but-a-digital-rights-advocate-says-victims-could-end-up-worse-off/",
+          "source": "Attack of the Fanboy"
         }
       ]
     },
@@ -199,44 +104,25 @@
         {
           "id": "mn1",
           "cat": "money",
-          "title": "AI 데이터 인프라 기업 Eon, 기업가치 70억 달러로 2억 5천만 달러 조달",
-          "meta": "AI 에이전트 시대 엔터프라이즈 데이터 인프라 투자의 대형 이정표",
+          "title": "OpenAI, 모금 목표 200억 달러로 하향 · IPO 2027년 상반기 예정",
+          "meta": "1조 2,500억 달러 밸류에이션에도 자금 조달 속도 못 미쳐 — IPO가 진짜 승부처",
           "date_local": "2026-12-01 (ET)",
           "date_kst": "KST 12/2",
           "warn": false,
           "bullets": [
-            "<b>이스라엘계 클라우드 데이터 기업 Eon이 시리즈 E로 2억 5천만 달러, 약 3,500억 원을 조달</b>했습니다. Georgian이 주도했습니다.",
-            "기업 가치는 70억 달러로, 직전 시리즈 D 때의 40억 달러에서 <b>75퍼센트 올랐습니다.</b>",
-            "핵심 제품 Eon Yukon은 <b>AI 에이전트용 시뮬레이션 환경과 실시간 데이터 서빙 계층</b>을 함께 제공합니다."
+            "OpenAI가 최근 펀딩 라운드 목표를 <b>300억 달러에서 200억 달러로 낮췄다</b>고 알려졌습니다.",
+            "현재 밸류에이션은 1조 2,500억 달러, 그러니까 <b>약 1,750조 원</b>이며, 10월 말 기준 110억 달러가 약정된 상태입니다.",
+            "IPO는 <b>2027년 상반기를 목표</b>로 하고 있으며, 연간 반복 매출, 그러니까 ARR은 약 500억 달러에 달합니다."
           ],
-          "why": "AI 에이전트가 기업 데이터를 직접 다루는 시대에 대비한 인프라 투자가 본격화되고 있습니다.",
+          "why": "목표 하향에도 <b>세계 최고 밸류에이션과 IPO 일정은 유지</b>돼, AI 투자 시장의 기준점이 될 수 있습니다.",
           "quiz": {
-            "q": "Eon의 이번 시리즈 E 기업 가치는?",
-            "opts": ["40억 달러", "50억 달러", "70억 달러", "100억 달러"],
+            "q": "이번 보도에서 밝혀진 OpenAI의 연간 반복 매출(ARR)은 약 얼마입니까?",
+            "opts": ["100억 달러", "200억 달러", "500억 달러", "1,000억 달러"],
             "ans": 2
           },
-          "you": "AI 인프라 투자에 관심 있는 분이라면 주목할 대형 딜입니다.",
-          "url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
-          "source": "SiliconANGLE"
-        },
-        {
-          "id": "mn2",
-          "cat": "money",
-          "title": "Kernel, AI 에이전트 브라우저 인프라에 6천만 달러 투자 유치",
-          "meta": "에이전트가 웹을 직접 쓰는 시대, 그 아래 깔리는 인프라 시장이 뜬다",
-          "date_local": "2026-12-01 (ET)",
-          "date_kst": "KST 12/2",
-          "warn": false,
-          "bullets": [
-            "<b>Kernel이 AI 에이전트가 웹 브라우저를 사용하는 인프라</b>를 위해 6천만 달러, 약 840억 원을 조달했습니다.",
-            "점점 많은 AI 에이전트가 웹을 직접 탐색·조작해야 하는 시대에, <b>안정적인 브라우저 실행 환경 수요</b>가 커지고 있습니다.",
-            "같은 날 AI 에이전트 보안 스타트업 Mint Security도 <b>2,700만 달러를 유치</b>하며, 에이전트 보안 시장도 자금이 몰렸습니다."
-          ],
-          "why": "AI 에이전트가 실제 업무를 수행하려면 브라우저·인프라 계층이 필수인데, <b>이 수직 시장에 처음으로 대형 자본이 유입</b>되고 있습니다.",
-          "quiz": null,
-          "you": null,
-          "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
-          "source": "Tech Startups"
+          "you": "OpenAI 밸류에이션과 IPO 일정은 AI 기업 투자 판단에 중요한 기준점이 됩니다.",
+          "url": "https://cryptobriefing.com/openai-valued-125-trillion-funding-round/",
+          "source": "CryptoBriefing"
         }
       ]
     },
@@ -248,71 +134,113 @@
         {
           "id": "k1",
           "cat": "korea",
-          "title": "리벨리온·퓨리오사AI, 대만과 AI 반도체 설계·제조 협력 확대",
-          "meta": "한국 설계 + 대만 제조 조합, 엔비디아 대항 연합의 현실적 경로로 부상",
-          "date_local": "2026-12-02 (KST)",
-          "date_kst": null,
-          "warn": false,
-          "bullets": [
-            "<b>한국경제인협회와 대만경제협력위원회</b>가 2일 서울에서 50차 한-대만 경제협력위원회를 열었습니다.",
-            "리벨리온은 <b>한국의 AI 반도체 설계 역량과 대만의 제조 역량을 결합</b>해 글로벌 AI 인프라 시장에 새 선택지를 제시하겠다고 밝혔습니다.",
-            "퓨리오사AI도 대만 협력 확대 의사를 밝혀, <b>한국 팹리스 AI 반도체 기업들의 대만 연대</b>가 본격화되는 모습입니다."
-          ],
-          "why": "엔비디아 GPU 대안 공급망 형성에서, <b>한국 팹리스 설계 플러스 대만 제조사 조합</b>이 현실적인 경쟁 경로로 떠오르고 있습니다.",
-          "quiz": {
-            "q": "리벨리온이 대만과의 협력에서 강조한 한국의 강점은?",
-            "opts": ["제조 역량", "패키징 기술", "설계 역량", "소재 개발"],
-            "ans": 2
-          },
-          "you": "반도체·AI 투자에 관심 있는 분이라면 한국 팹리스와 대만 제조사 연대 흐름을 주목하세요.",
-          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020039",
-          "source": "한국경제TV"
-        },
-        {
-          "id": "k2",
-          "cat": "korea",
-          "title": "2027년 HBM, 그러니까 고대역폭 메모리 가격이 올해보다 122퍼센트 오른다",
-          "meta": "HBM 공급 매진 속 가격 폭등 예고 — 반도체 투자자에게 가장 중요한 수치",
+          "title": "전남광주, 국산 AI 반도체 검증센터 개소 — NPU 해외 진출 발판",
+          "meta": "국산 NPU가 세계로 나가려면 공인된 테스트베드가 필요 — 광주가 그 역할 맡는다",
           "date_local": "2026-12-03 (KST)",
           "date_kst": null,
           "warn": false,
           "bullets": [
-            "<b>삼성전자와 SK하이닉스의 2027년 HBM 공급 물량은 이미 사실상 매진</b>됐다고 복수 매체가 전했습니다.",
-            "시장조사기관 트렌드포스는 내년 HBM 평균 판매 가격이 올해보다 <b>122퍼센트 상승</b>할 것으로 추정했습니다.",
-            "두 회사 모두 HBM4 가격 협상을 마쳤고, <b>HBM5 로드맵 경쟁</b>에도 동시에 돌입한 상태입니다."
+            "광주광역시 첨단3지구에 <b>국산 AI 반도체, 그러니까 NPU 검증센터가 오늘 공식 개소</b>했습니다.",
+            "사업비는 120억 원이며 <b>AI융합산업진흥원, 즉 AICA가 운영</b>을 맡아 올해 10건의 검증을 지원할 예정입니다.",
+            "국산 NPU가 해외에 진출하려면 <b>공인 성능 인증이 필수</b>인데, 이 센터가 그 첫 관문이 됩니다."
           ],
-          "why": "<b>AI 서버 수요 증가가 HBM 공급자의 협상력을 더 키우는</b> 구조로, 삼성·SK하이닉스의 내년 실적에 직접 영향을 줍니다.",
+          "why": "국산 NPU의 <b>해외 시장 진입 장벽을 낮추는 핵심 인프라</b>로, 국내 AI 반도체 생태계 성장에 직접적인 역할을 할 수 있습니다.",
           "quiz": {
-            "q": "트렌드포스가 추정한 2027년 HBM 평균 판매 가격 상승률은?",
-            "opts": ["51퍼센트", "75퍼센트", "100퍼센트", "122퍼센트"],
-            "ans": 3
+            "q": "오늘 개소한 국산 AI 반도체 검증센터의 사업비는 얼마입니까?",
+            "opts": ["50억 원", "80억 원", "120억 원", "200억 원"],
+            "ans": 2
           },
-          "you": "HBM·반도체 투자에 관심 있는 분에게 핵심 수치입니다.",
-          "url": "https://m.news.nate.com/view/20261203n00888",
+          "you": null,
+          "url": "https://www.fnnews.com/news/202612031452513581",
+          "source": "파이낸셜뉴스"
+        },
+        {
+          "id": "k2",
+          "cat": "korea",
+          "title": "SK그룹 ICT 4사, AI 중심 조직 개편 · 신임 임원 24명 선임",
+          "meta": "SK ICT 계열사 전체가 한 번에 AI 체제로 — 반도체 투자조직도 강화",
+          "date_local": "2026-12-03 (KST)",
+          "date_kst": null,
+          "warn": false,
+          "bullets": [
+            "SK텔레콤 등 SK 그룹 <b>ICT 계열사 4곳이 오늘 일제히 AI 중심 조직 개편</b>을 단행했습니다.",
+            "이번 인사에서 <b>신임 임원 24명이 선임</b>됐으며, 반도체 투자 조직과 제조 AI 조직이 함께 강화됐습니다.",
+            "쉽게 말해, <b>SK 전체가 AI를 주축으로 사업 구조를 재편</b>하는 신호탄으로 볼 수 있습니다."
+          ],
+          "why": "국내 2위 대기업집단 SK가 <b>ICT 전 계열사에 걸쳐 AI 중심 체제로 전환</b>한 것은 국내 AI·반도체 산업 주도권 경쟁에서 중요한 움직임입니다.",
+          "quiz": {
+            "q": "이번 SK 그룹 조직 개편에서 선임된 신임 임원은 총 몇 명입니까?",
+            "opts": ["12명", "18명", "24명", "30명"],
+            "ans": 2
+          },
+          "you": null,
+          "url": "https://m.news.nate.com/view/20261203n31496",
           "source": "네이트 뉴스"
         },
         {
           "id": "k3",
           "cat": "korea",
-          "title": "국가AI전략위, 글로벌 AI 협력 TF 출범 — G20·OECD 의제 주도 선언",
-          "meta": "한국이 AI 소비국에서 글로벌 의제 설정국으로 올라서려는 첫 조직 행동",
-          "date_local": "2026-12-02 (KST)",
+          "title": "정부, 피지컬 AI·반도체·AI 데이터센터 '3대 메가프로젝트' 2027년 본격 추진 선언",
+          "meta": "21조 원 AI 예산의 3대 축 — 공공 AI 업무 담당자라면 직접 연관",
+          "date_local": "2026-12-03 (KST)",
           "date_kst": null,
           "warn": false,
           "bullets": [
-            "<b>국가인공지능전략위원회가 2일 서울스퀘어에서 글로벌 AI 전략적 협력 TF를 공식 출범</b>시켰습니다.",
-            "TF는 국가별 AI 강점을 담은 '글로벌 AI 정책 메뉴판'을 만들고, <b>피지컬 AI, 보건의료, AI 안전, 공공 AI 전환</b>을 중점 분야로 삼겠다고 밝혔습니다.",
-            "내년에는 <b>G20, OECD, APEC, 제네바 AI 서밋</b> 등 주요 국제 무대에서 한국이 직접 의제를 제안할 계획입니다."
+            "정부가 <b>피지컬 AI, 반도체, AI 데이터센터를 3대 메가프로젝트로 지정</b>하고 2027년 본격 추진을 선언했습니다.",
+            "2027년 AI 분야 예산은 <b>21조 3,000억 원</b>이며, 피지컬 AI는 처음으로 국가 전략산업으로 공식 지정됐습니다.",
+            "피지컬 AI란 <b>로봇·드론 등 현실 세계에서 작동하는 AI 시스템</b>을 뜻하며, 이 분야를 처음으로 국가 과제로 삼은 것입니다."
           ],
-          "why": "<b>글로벌 AI 정책 흐름에 한국이 직접 참여하는 채널이 공식화</b>됐으며, 공공 기관 AI 업무 담당자라면 주목할 변화입니다.",
+          "why": "AI 예산 21조 원과 3대 메가프로젝트 선언은 <b>공공 기관의 내년 AI 사업 계획 방향에 직접적인 근거</b>가 됩니다.",
           "quiz": {
-            "q": "국가AI전략위 글로벌 협력 TF가 명시한 국제회의가 아닌 것은?",
-            "opts": ["G20", "OECD", "NATO", "APEC"],
+            "q": "정부가 발표한 2027년 AI 분야 예산 규모는?",
+            "opts": ["10조 2,000억 원", "15조 7,000억 원", "21조 3,000억 원", "28조 5,000억 원"],
             "ans": 2
           },
-          "you": "공공 기관 AI 업무 종사자에게 직결되는 정책 변화입니다.",
-          "url": "https://www.etnews.com/20261202000478",
-          "source": "전자신문"
+          "you": "공공 기관 AI 업무 종사자라면 내년 사업 계획에 이 3대 메가프로젝트를 직접 반영할 필요가 있습니다.",
+          "url": "https://m.news.nate.com/view/20261203n31964",
+          "source": "네이트 뉴스"
+        },
+        {
+          "id": "k4",
+          "cat": "korea",
+          "title": "IBK자산운용, 국내 AI 반도체 핵심 3종목 집중 ETF 출시",
+          "meta": "삼성·SK하이닉스·한미반도체 집중 투자 — 채권 50% 섞어 변동성 낮춘 혼합형",
+          "date_local": "2026-12-03 (KST)",
+          "date_kst": null,
+          "warn": false,
+          "bullets": [
+            "IBK자산운용이 오늘 <b>K-AI반도체코어테크TOP3 채권혼합50 ETF를 출시</b>했습니다.",
+            "이 ETF는 <b>주식 50퍼센트, 채권 50퍼센트</b>의 혼합형 구조로, 반도체 주가 변동성을 채권으로 완충합니다.",
+            "쉽게 말해, <b>AI 반도체 핵심 종목에 투자하되 위험은 낮추고 싶은 투자자</b>에게 맞춘 상품입니다."
+          ],
+          "why": "채권 혼합형 구조는 <b>반도체 주가 변동성을 걱정하는 보수적 투자자</b>도 AI 반도체 성장에 편하게 올라탈 수 있는 발판이 됩니다.",
+          "quiz": {
+            "q": "IBK자산운용이 출시한 AI 반도체 ETF의 주식 편입 비율은 얼마입니까?",
+            "opts": ["30퍼센트", "40퍼센트", "50퍼센트", "70퍼센트"],
+            "ans": 2
+          },
+          "you": null,
+          "url": "https://m.news.nate.com/view/20261203n25458",
+          "source": "네이트 뉴스"
+        },
+        {
+          "id": "k5",
+          "cat": "korea",
+          "title": "이주완 박사 경고 — 'AI 공급 과잉 이미 시작, 삼성·SK하이닉스 주가 조정 올 수 있다'",
+          "meta": "데이터센터 투자 거품론 재점화 — HBM 강세 속에서 나온 역발상 경고",
+          "date_local": "2026-12-03 (KST)",
+          "date_kst": null,
+          "warn": true,
+          "bullets": [
+            "이주완 박사가 <b>AI 공급 과잉이 이미 시작됐다</b>며 국내 반도체 주가에 경고를 보냈습니다.",
+            "그는 <b>데이터센터 투자가 실제 AI 수요를 초과</b>했고, 주가는 과대평가 구간에 들어섰다고 주장했습니다.",
+            "다만 <b>HBM, 그러니까 고대역폭 메모리 수요는 여전히 견조</b>하다는 점을 함께 언급했습니다."
+          ],
+          "why": null,
+          "quiz": null,
+          "you": null,
+          "url": "https://www.fnnews.com/news/202612030002334690",
+          "source": "파이낸셜뉴스"
         }
       ]
     }
